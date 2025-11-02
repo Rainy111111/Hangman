@@ -13,12 +13,12 @@ pygame.display.set_caption("Hangman Game")
 # Colors
 WHITE = (255, 255, 255)
 BLACK = (0, 0, 0)
-RED = (255, 0, 225)
-BLUE = (0, 225, 255)
+RED = (245, 0, 225)
+BLUE = (0, 200, 255)
 
 # Fonts
-FONT = pygame.font.SysFont("ariel", 40)
-LARGE_FONT = pygame.font.SysFont("ariel", 40)
+FONT = pygame.font.SysFont("courier", 40)
+LARGE_FONT = pygame.font.SysFont("courier", 40)
 
 #Welcome
 def display_message(message):
